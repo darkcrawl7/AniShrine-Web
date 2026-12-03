@@ -1,13 +1,13 @@
 
 {
-  "versionCode": 6,
-  "versionName": "0.3.1",
-  "apkUrl": "https://anishrine.pages.dev/downloads/AniShrine-0.3.1.apk",
-  "sha256": "REPLACE_WITH_REAL_64_CHARACTER_SHA256",
+  "versionCode": 5,
+  "versionName": "0.3.0",
+  "apkUrl": "https://anishrine.pages.dev/downloads/AniShrine-0.3.0.apk",
+  "sha256": "05efc1ddd91e9dcb5624f41fb228e2b53dbbd840ea609e46768e33c94add6be8",
   "apkSizeBytes": 36410526,
   "changelog": [
-    "Release note line 1",
-    "Release note line 2"
+    "bug fixes and overall improvement",
+    "new animation and new sources"
   ],
   "mandatory": false,
   "minSupportedVersionCode": 0,
