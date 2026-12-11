@@ -1,9 +1,9 @@
 
 {
-  "versionCode": 7,
-  "versionName": "0.5.0",
+  "versionCode": 8,
+  "versionName": "0.6.0",
   "apkUrl": "https://anishrine.pages.dev/downloads/anishrine.apk",
-  "sha256": "9a5bc822bf600e65610faaf106d3e48365b39f57c1b9c96dd94f0cbc70729afd",
+  "sha256": "f65438d793c44bc6ebb46abfc9b5e30655dbb2d48d566a428d7fe7c814033f89",
   "apkSizeBytes": 36410526,
   "changelog": [
     "bug fixes and overall improvement",
