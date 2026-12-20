@@ -1,10 +1,10 @@
 
 {
-  "versionCode": 10,
-  "versionName": "0.8.0",
+  "versionCode": 11,
+  "versionName": "0.9.0",
   "apkUrl": "https://anishrine.pages.dev/downloads/anishrine.apk",
-  "sha256": "6b38fab558f3e63072f6f4e7ec754d951d051b3ee70c6bf488c4713cd7df41cd",
-  "apkSizeBytes": 36410526,
+  "sha256": "e4d15009aa71888880e7fc973a132e4a4c9a7b9da4dd110f6f3ea71045bdbcc0",
+  "apkSizeBytes": (17469564,
   "changelog": [
   "Faster Home loading, snappier server switching, and lighter overall performance",
   "More compact player controls with Previous/Next buttons and swipe-to-seek sensitivity slider",
