@@ -3,12 +3,17 @@
   "versionCode": 9,
   "versionName": "0.7.0",
   "apkUrl": "https://anishrine.pages.dev/downloads/anishrine.apk",
-  "sha256": "de171d0ca67e11d67776dac7bb1e48e966b20a340a974f61eb128e80db2fd6ec",
+  "sha256": "6b38fab558f3e63072f6f4e7ec754d951d051b3ee70c6bf488c4713cd7df41cd",
   "apkSizeBytes": 36410526,
   "changelog": [
-    "bug fixes and overall improvement",
-    "new animation and new sources"
-  ],
+  "Faster Home loading, snappier server switching, and lighter overall performance",
+  "More compact player controls with Previous/Next buttons and swipe-to-seek sensitivity slider",
+  "Added live subtitle preview and customization directly inside the player",
+  "Cleaner quality options up to 4K and smarter automatic server and language switching",
+  "Added unlimited scrolling across every space and inline Expand on Home sections",
+  "Improved horizontal Manga reading mode with pinch-to-zoom and double-tap zoom",
+  "Added tap-to-skip intro, smoother playback transitions, and general UI polish"
+],
   "mandatory": false,
   "minSupportedVersionCode": 0,
   "publishedAt": "2026-12-02T16:00:00Z"
