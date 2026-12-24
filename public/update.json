@@ -1,9 +1,9 @@
 
 {
-  "versionCode": 11,
-  "versionName": "0.9.0",
+  "versionCode": 12,
+  "versionName": "1.0.0",
   "apkUrl": "https://anishrine.pages.dev/downloads/anishrine.apk",
-  "sha256": "e4d15009aa71888880e7fc973a132e4a4c9a7b9da4dd110f6f3ea71045bdbcc0",
+  "sha256": "fda86afebd7416b879656587987ddaea86c831a5fd6928839c8fc5d6e4b35e43",
   "apkSizeBytes": 17469564,
   "changelog": [
   "Faster Home loading, snappier server switching, and lighter overall performance",
