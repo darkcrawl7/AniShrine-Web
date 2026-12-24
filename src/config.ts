@@ -6,8 +6,8 @@
  *
  * The release fields are shown only when filled in. Do not invent values.
  */export const APK_DOWNLOAD_URL = "https://anishrine.pages.dev/anishrine.apk";
-export const APP_VERSION = "0.4.0";
-export const APK_FILE_SIZE = "6.8 MB";
+export const APP_VERSION = "1.0.0";
+export const APK_FILE_SIZE = "17.8 MB";
 export const APK_RELEASE_DATE = "2026-11-15";
 export const APK_CHANGELOG: string[] = [];
 
